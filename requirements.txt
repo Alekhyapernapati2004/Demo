@@ -1,0 +1,13 @@
+streamlit
+google-generativeai
+python-dotenv
+pillow
+langchain
+langchain-core
+langchain-community
+langchain-google-g
+faiss-cpu
+PyPDF2
+langchain-huggingface-transformers
+faiss-cpu
+sentence-transformers
